@@ -1,7 +1,7 @@
 import Project from "../single-components/Project";
 import book from "../../assets/open-book.png";
 import resume from "../../assets/resume.png";
-import weather from "../../assets/cloudy-day.png";
+import server from "../../assets/servers-2.png";
 import ai from "../../assets/artificial-intelligence-2.png";
 
 // ProjectList component used for gathering individual projects
@@ -9,6 +9,17 @@ function ProjectList() {
   return (
     <>
       <div>
+        <Project
+          title="Home Server"
+          skills="Linux, Networking, Agents, Automation"
+          description="Home server project, where I run Hermes Agent, 
+          Home Assistant and other open source software locally.
+          The server is running on a HP ProDesk 600 G2 mini PC. More 
+          functionality will be added as the server expands. Documentation 
+          can be found on LinkedIn."
+          link="https://www.linkedin.com/in/joonahonen/details/projects/"
+          iconSrc={server}
+        />
         <Project
           title="Bachelor's project: Intelligent Knowledge Assistant"
           skills="Python, AI, LLMs, Teamwork"
@@ -41,15 +52,6 @@ function ProjectList() {
           Also ment to highlight skills and experience, like a regular CV."
           link="https://github.com/joonahonen/cv-webapp"
           iconSrc={resume}
-        />
-        <Project
-          title="Weatherapp"
-          skills="Java, Teamwork, API"
-          description="Course-project made using Java. 
-          Weatherapp is a desktop application that gets real-time weather information using and API-service! 
-          The app was made my myself and another student. It is outdated, but shows real world knowledge of Java programming skills."
-          link="https://github.com/joonahonen/o4_saasovellus"
-          iconSrc={weather}
         />
       </div>
     </>

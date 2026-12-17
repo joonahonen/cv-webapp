@@ -5,13 +5,13 @@ function SkillList() {
   return (
     <>
       <div>
-        <Skill title="Team-work" level="Master" />
+        <Skill title="Learning" level="Master" />
         <Skill title="Sales" level="Expert" />
-        <Skill title="Java-development" level="Expert" />
-        <Skill title="Python" level="Advanced" />
+        <Skill title="Java" level="Expert" />
+        <Skill title="Python" level="Expert" />
+        <Skill title="AI and Codex" level="Advanced" />
+        <Skill title="Linux" level="Advanced" />
         <Skill title="React" level="Advanced" />
-        <Skill title="Node.js" level="Advanced" />
-        <Skill title="Figma" level="Advanced" />
       </div>
     </>
   );

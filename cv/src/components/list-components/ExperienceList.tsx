@@ -11,7 +11,8 @@ function ExperienceList() {
           position="Computer Salesperson"
           date="04/2026 - Present"
           description="Computer salesperson for Nuvoo.com, in Oulu.
-          My job consists of selling computers to customers, providing customer service and IT-support. The job has helped me develop excellent sales and IT-support skills."
+          My job consists of selling computers to customers, providing customer service and IT-support. The job has helped me develop excellent sales and IT-support skills.
+           I have also gained experience in Azure and Claude through small projects at work."
         />
         <Experience
           workPlace="Martela"
